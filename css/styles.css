@@ -195,6 +195,11 @@ footer .sticker{width:104px;height:104px;margin-bottom:.6rem}
 .muestra b{display:block;font-size:.9rem}
 .muestra small{font-family:var(--f-mano);font-size:1.2rem;color:var(--azul)}
 .tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem}
+
+/* ========== 20. Css para el proyecto del mnú ====== */
+.paginas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem}
+.paginas img{height:auto}
+.portada-menu{max-width:520px;margin-inline:auto}
 .tipo-card{background:#fff;padding:1.5rem;box-shadow:var(--sombra)}
 .tipo-card .aa{display:block;font-size:4.5rem;line-height:1;color:var(--acento,var(--fucsia))}
 .tipo-card b{display:block;margin:.5rem 0 .3rem}
